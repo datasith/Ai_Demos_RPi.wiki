@@ -26,10 +26,19 @@ WantedBy=multi-user.target
 * Whereas you can enable the service for the root user, your modules and other things are likely available to the user (e.g., `pi`) so the script might fail. Luckily, you can add the `--user` option **and** remove the `sudo` command so that the script runs as if executed by the user:
 
 ```
-systemctl --user enable dummy.service
-systemctl --user start dummy.service
+systemctl --user enable my_script.service
 ```
 
-* Reboot the system, and you're good to go. HTH!
+* Running it now to see if it works:
+```
+systemctl --user start my_script.service
+```
+
+* Check to see that everything looks good:
+```
+systemctl status --user my_script.service
+```
+
+* Troubleshoot anything that you need, and then reboot the system. You're good to go and the script will run right at startup. HTH!
 
 ```sudo reboot```
