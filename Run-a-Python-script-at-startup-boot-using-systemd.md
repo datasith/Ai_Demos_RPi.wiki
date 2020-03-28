@@ -1,8 +1,10 @@
 When using a Raspberry Pi, this often comes up. For running a python script at startup (during boot) in Raspbian, follow these instructions.
 
-* Create a file:
+* Create a file using your favorite text editor (in my case, I'll use VIM):
 
 `sudo vi /lib/systemd/system/my_script.service`
+
+* Add the following contents to it:
 
 ```
 [Unit]
