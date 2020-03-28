@@ -2,7 +2,9 @@ When using a Raspberry Pi, running a script during startup is something we often
 
 * Create a file using your favorite text editor (in my case, I'll use Vim):
 
-`sudo vi /etc/systemd/system/my_script.service`
+```
+sudo vi /etc/systemd/system/my_script.service
+```
 
 * Add the following contents to it. Note to change the name/location of your script and log file. Also, if you're using Python 3 change it accordingly (i.e., `/usr/bin/python3...`):
 
@@ -21,7 +23,9 @@ WantedBy=multi-user.target
 
 * Reload the daemon using `sudo`:
 
-`sudo systemctl daemon-reload`
+```
+sudo systemctl daemon-reload
+```
 
 * Whereas you can enable the service for the root user, your modules and other things are likely available to the user (e.g., `pi`) so the script might fail. Luckily, you can add the `--user` option **and** remove the `sudo` command so that the script runs as if executed by the user:
 
