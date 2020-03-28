@@ -39,7 +39,7 @@ systemctl --user start my_script.service
 systemctl status --user my_script.service
 ```
 
-* Troubleshoot anything that you need, and then reboot the system. 
+* Troubleshoot anything that you need, and then reboot the system:
 
 ```sudo reboot```
 
