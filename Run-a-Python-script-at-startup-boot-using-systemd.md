@@ -13,7 +13,7 @@ After=multi-user.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/pi/scripts/my_script.py
+ExecStart=/usr/bin/python3 /home/pi/scripts/my_script.py > /home/pi/myscript.log 2>&1
 
 [Install]
 WantedBy=multi-user.target
