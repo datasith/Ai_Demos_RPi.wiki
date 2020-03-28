@@ -11,14 +11,14 @@ sudo vi /etc/systemd/system/my_script.service
 ```
 [Unit]
 Description=My Python Script
-After=multi-user.target
+After=default.target
 
 [Service]
 Type=simple
 ExecStart=/usr/bin/python /home/pi/scripts/my_script.py > /home/pi/my_script.log 2>&1
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
 * Reload the daemon using `sudo`:
