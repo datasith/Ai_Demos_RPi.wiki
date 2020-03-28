@@ -1,3 +1,5 @@
+When using a Raspberry Pi, this often comes up. For running a python script at startup (during boot) in Raspbian, follow these instructions
+
 Create a file:
 
 `sudo vi /lib/systemd/system/my_script.service`
