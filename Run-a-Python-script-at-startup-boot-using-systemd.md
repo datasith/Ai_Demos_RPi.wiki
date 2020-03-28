@@ -1,10 +1,10 @@
-When using a Raspberry Pi, this often comes up. For running a python script at startup (during boot) in Raspbian, follow these instructions.
+When using a Raspberry Pi, running a script during startup is something we often want to do. The process isn't terribly difficult, but it does takes a few steps. Follow this instructions for getting it done!
 
 * Create a file using your favorite text editor (in my case, I'll use Vim):
 
-`sudo vi /lib/systemd/system/my_script.service`
+`sudo vi /etc/systemd/system/my_script.service`
 
-* Add the following contents to it:
+* Add the following contents to it. Note to change the name/location of your script and log file. Also, if you're using Python 3 change it accordingly (i.e., `/usr/bin/python3...`):
 
 ```
 [Unit]
@@ -13,21 +13,23 @@ After=multi-user.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/pi/scripts/my_script.py > /home/pi/my_script.log 2>&1
+ExecStart=/usr/bin/python /home/pi/scripts/my_script.py > /home/pi/my_script.log 2>&1
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-* Reload the daemon:
+* Reload the daemon using `sudo`:
 
 `sudo systemctl daemon-reload`
 
-* Enable the service to run on startup:
+* Whereas you can enable the service for the root user, your modules and other things are likely available to the user (e.g., `pi`) so the script might fail. Luckily, you can add the `--user` option **and** remove the `sudo` command so that the script runs as if executed by the user:
 
 ```
-sudo systemctl enable dummy.service
-sudo systemctl start dummy.service
+systemctl --user enable dummy.service
+systemctl --user start dummy.service
 ```
 
 * Reboot the system, and you're good to go. HTH!
+
+```sudo reboot```
