@@ -1,1 +1,0 @@
-Find a series of notes for typical tasks we want to do on the Raspberry Pi.
