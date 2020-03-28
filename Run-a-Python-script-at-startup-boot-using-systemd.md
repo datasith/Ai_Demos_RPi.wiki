@@ -39,6 +39,8 @@ systemctl --user start my_script.service
 systemctl status --user my_script.service
 ```
 
-* Troubleshoot anything that you need, and then reboot the system. You're good to go and the script will run right at startup. HTH!
+* Troubleshoot anything that you need, and then reboot the system. 
 
 ```sudo reboot```
+
+You're good to go and the script will run right at startup. HTH!
