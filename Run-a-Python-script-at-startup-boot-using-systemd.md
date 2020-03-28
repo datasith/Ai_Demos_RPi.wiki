@@ -6,7 +6,7 @@ When using a Raspberry Pi, running a script during startup is something we often
 sudo vi /etc/systemd/system/my_script.service
 ```
 
-* Add the following contents to it. Note to change the name/location of your script and log file. Also, if you're using Python 3 change it accordingly (i.e., `/usr/bin/python3...`):
+* Add the following contents to it. Note to change the name/location of your script and log file. Also, if you're using Python 3 change it accordingly (i.e., `/usr/bin/python3 ...`):
 
 ```
 [Unit]
@@ -45,6 +45,8 @@ systemctl status --user my_script.service
 
 * Troubleshoot anything that you need, and then reboot the system:
 
-```sudo reboot```
+```
+sudo reboot
+```
 
 You're good to go and the script will run right at startup. HTH!
