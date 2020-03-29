@@ -3,7 +3,7 @@ When using a Raspberry Pi, running a script during startup is something we often
 * Create a file using your favorite text editor (in my case, I'll use Vim):
 
 ```
-sudo vi /etc/systemd/system/my_script.service
+sudo vi /etc/systemd/user/my_script.service
 ```
 
 * Add the following contents to it. Note to change the name/location of your script and log file. Also, if you're using Python 3 change it accordingly (i.e., `/usr/bin/python3 ...`):
