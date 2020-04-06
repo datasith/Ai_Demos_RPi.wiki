@@ -1,4 +1,4 @@
-Create the file wpa-supplicant.conf in the `/boot` partition, and include the following details:
+Create the file `wpa_supplicant.conf` in the `/boot` partition, and include the following details:
 
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
