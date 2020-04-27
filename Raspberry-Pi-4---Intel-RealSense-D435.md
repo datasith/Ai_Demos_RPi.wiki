@@ -3,17 +3,30 @@
     sudo apt-get update && sudo apt-get dist-upgrade
     sudo apt-get install automake libtool vim
 
-Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
+* Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
 
     sudo raspi-config
 
-Increase swap to 2GB by changing the file below to `CONF_SWAPSIZE=2048`:
+* Increase swap to 2GB by changing the file below to `CONF_SWAPSIZE=2048`:
 
     sudo vim /etc/dphys-swapfile
 
-Apply the change: 
+* Apply the change: 
 
     sudo /etc/init.d/dphys-swapfile restart swapon -s
+
+* Create a new `udev` rule:
+
+    cd ~
+    git clone https://github.com/IntelRealSense/librealsense.git
+    cd librealsense
+    sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/ 
+
+* Apply the change (needs to be run by root):
+
+    sudo su
+    udevadm control --reload-rules && udevadm trigger
+    exit
 
 ## Installation
 
