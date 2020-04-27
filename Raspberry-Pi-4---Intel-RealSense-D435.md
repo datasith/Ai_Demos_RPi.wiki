@@ -101,7 +101,7 @@ sudo -H pip3 install pyopengl
 sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
 ```
 
-* Change pi settings (enable OpenGL):
+* Change pi settings (enable OpenGL), and select yes to rebooting:
 ```
 sudo raspi-config
 "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
