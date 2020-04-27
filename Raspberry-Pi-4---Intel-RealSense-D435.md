@@ -4,55 +4,55 @@
     sudo apt-get install automake libtool vim
 
 * Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
-
-    sudo raspi-config
-
+````
+sudo raspi-config
+````
 * Increase swap to 2GB by changing the file below to `CONF_SWAPSIZE=2048`:
-
-    sudo vim /etc/dphys-swapfile
-
+````
+sudo vim /etc/dphys-swapfile
+````
 * Apply the change: 
-
-    sudo /etc/init.d/dphys-swapfile restart swapon -s
-
+````
+sudo /etc/init.d/dphys-swapfile restart swapon -s
+````
 * Create a new `udev` rule:
-
-    cd ~
-    git clone https://github.com/IntelRealSense/librealsense.git
-    cd librealsense
-    sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/ 
-
+````
+cd ~
+git clone https://github.com/IntelRealSense/librealsense.git
+cd librealsense
+sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/ 
+````
 * Apply the change (needs to be run by root):
-
-    sudo su
-    udevadm control --reload-rules && udevadm trigger
-    exit
-
+````
+sudo su
+udevadm control --reload-rules && udevadm trigger
+exit
+````
 * Modify the path by adding the following line to the `.bashrc` file:
-
-    export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
-
+````
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+````
 * Apply the change:
-
-    source ~/.bashrc
-
+````
+source ~/.bashrc
+````
 ## Installation
 
 * Install `protobuf`:
-
-    cd ~
-    git clone --depth=1 -b v3.10.0 https://github.com/google/protobuf.git
-    cd protobuf
-    ./autogen.sh
-    ./configure
-    make -j1
-    sudo make install
-    cd python
-    export LD_LIBRARY_PATH=../src/.libs
-    python3 setup.py build --cpp_implementation 
-    python3 setup.py test --cpp_implementation
-    sudo python3 setup.py install --cpp_implementation
-    export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=cpp
-    export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION_VERSION=3
-    sudo ldconfig
-    protoc --version
+````
+cd ~
+git clone --depth=1 -b v3.10.0 https://github.com/google/protobuf.git
+cd protobuf
+./autogen.sh
+./configure
+make -j1
+sudo make install
+cd python
+export LD_LIBRARY_PATH=../src/.libs
+python3 setup.py build --cpp_implementation 
+python3 setup.py test --cpp_implementation
+sudo python3 setup.py install --cpp_implementation
+export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=cpp
+export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION_VERSION=3
+sudo ldconfig
+protoc --version
