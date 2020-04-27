@@ -93,3 +93,10 @@ export PYTHONPATH=$PYTHONPATH:/usr/local/lib
 ````
 source ~/.bashrc
 ````
+
+* Install `openGL`:
+```
+sudo apt-get install python-opengl
+sudo -H pip3 install pyopengl
+sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
+```
