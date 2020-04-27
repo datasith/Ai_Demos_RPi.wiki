@@ -1,3 +1,11 @@
+## Pre-install
+
+    sudo apt-get update && sudo apt-get dist-upgrade
+
+Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
+
+    sudo raspi-config
+
 ## Installation
 
 Followed this procedure with the modifications below:
