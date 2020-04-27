@@ -77,3 +77,19 @@ cmake .. -DBUILD_EXAMPLES=false -DCMAKE_BUILD_TYPE=Release -DFORCE_LIBUVC=true
 make -j1
 sudo make install
 ````
+
+* Install
+```
+cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
+make -j1
+sudo make install
+```
+
+* Modify the path by adding the following line to the `.bashrc` file:
+````
+export PYTHONPATH=$PYTHONPATH:/usr/local/lib
+````
+* Apply the change:
+````
+source ~/.bashrc
+````
