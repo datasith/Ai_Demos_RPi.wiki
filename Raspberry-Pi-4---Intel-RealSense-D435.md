@@ -1,10 +1,16 @@
-compiling on Raspberry Pi 4
-$uname -a
-::Linux raspberrypi 4.19.75-v7l+ #1270 SMP Tue Sep 24 18:51:41 BST 2019 armv7l GNU/Linux
-$gcc -v
-::gcc version 8.3.0 (Raspbian 8.3.0-6+rpi1)
-$cmake --version
-::cmake version 3.13.4
+## Installation
+
+Followed this procedure with the modifications below:
+* [Intel's RealSense Repo](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_raspbian.md)
+
+## Compiling on a Raspberry Pi 4
+
+    $ uname -a
+    Linux raspberrypi 4.19.75-v7l+ #1270 SMP Tue Sep 24 18:51:41 BST 2019 armv7l GNU/Linux
+    $ gcc -v
+    gcc version 8.3.0 (Raspbian 8.3.0-6+rpi1)
+    $ cmake --version
+    cmake version 3.13.4
 
 Install packages
 you will get an error message for example:Unable to locate package libdrm-amdgpu1-dbg.
