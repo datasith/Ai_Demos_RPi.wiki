@@ -69,7 +69,7 @@ sudo ldconfig
 rm libtbb-dev_2018U2_armhf.deb
 ````
 
-* Install RealSense SDK (`librealsense`):
+* Install RealSense SDK `librealsense`:
 ````
 cd ~/librealsense
 mkdir  build  && cd build
