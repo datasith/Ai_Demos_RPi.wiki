@@ -94,9 +94,15 @@ export PYTHONPATH=$PYTHONPATH:/usr/local/lib
 source ~/.bashrc
 ````
 
-* Install `openGL`:
+* Install `OpenGL`:
 ```
 sudo apt-get install python-opengl
 sudo -H pip3 install pyopengl
 sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
+```
+
+* Change pi settings (enable OpenGL):
+```
+sudo raspi-config
+"7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
 ```
