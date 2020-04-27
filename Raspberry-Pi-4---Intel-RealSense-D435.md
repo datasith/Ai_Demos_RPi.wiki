@@ -1,7 +1,7 @@
 ## Pre-install Requirements
 
     sudo apt-get update && sudo apt-get dist-upgrade
-    sudo apt-get install automake libtool vim
+    sudo apt-get install automake libtool vim cmake
 
 * Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
 ````
