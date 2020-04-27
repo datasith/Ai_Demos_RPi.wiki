@@ -1,8 +1,10 @@
 ## Pre-install Requirements
 
+* Start with updating, upgrading, and installing dependencies and tools:
+```
     sudo apt-get update && sudo apt-get dist-upgrade
-    sudo apt-get install automake libtool vim cmake
-
+    sudo apt-get install automake libtool vim cmake libusb-1.0-0-dev
+```
 * Expand the filesystem by selecting the `Advanced Options` menu entry, and select yes to rebooting:
 ````
 sudo raspi-config
@@ -71,7 +73,7 @@ rm libtbb-dev_2018U2_armhf.deb
 ````
 cd ~/librealsense
 mkdir  build  && cd build
-cmake .. -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=Release -DFORCE_LIBUVC=true
+cmake .. -DBUILD_EXAMPLES=false -DCMAKE_BUILD_TYPE=Release -DFORCE_LIBUVC=true
 make -j1
 sudo make install
 ````
