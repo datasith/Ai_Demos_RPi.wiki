@@ -116,7 +116,7 @@ sudo raspi-config
 "7. Advanced Options" – "A5 Resolution" – "DMT Mode 85 1280X720 60Hz 16:9"
 ```
 
-* Select "Finish" on the `raspi-config` menu, and select "Yes" to rebooting.
+* Select "Finish" on the `raspi-config` menu, and select "Yes" to rebooting
 
 * Install a VNC client on another computer, for example [VNC Viewer by RealVNC](https://www.realvnc.com/en/connect/download/viewer/)
 
