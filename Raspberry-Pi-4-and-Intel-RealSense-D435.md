@@ -124,3 +124,4 @@ sudo raspi-config
 ```
 realsense-viewer
 ```
+![Image of Intel's RealSense Viewer](https://github.com/acrobotic/Ai_Demos_RPi/blob/master/realsense/img/viewer.png)
