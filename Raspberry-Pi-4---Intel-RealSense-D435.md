@@ -107,6 +107,8 @@ sudo raspi-config
 "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
 ```
 
+## Remote Operation
+
 * Enable `VNC`:
 ```
 "3. Boot Options" – "B1 Desktop/CLI" – "B4 Desktop Autologin"
@@ -115,3 +117,10 @@ sudo raspi-config
 ```
 
 * Select "Finish" on the `raspi-config` menu, and select "Yes" to rebooting.
+
+* Install a VNC client on another computer, for example [VNC Viewer by RealVNC](https://www.realvnc.com/en/connect/download/viewer/)
+
+* VNC into the Raspberry Pi and run the built-in viewer from a terminal window:
+```
+realsense-viewer
+```
