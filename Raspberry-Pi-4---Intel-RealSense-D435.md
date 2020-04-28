@@ -101,8 +101,16 @@ sudo -H pip3 install pyopengl
 sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
 ```
 
-* Change pi settings (enable OpenGL), and select yes to rebooting:
+* Change pi settings (enable `OpenGL`), and select yes to rebooting:
 ```
 sudo raspi-config
 "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
+```
+
+* Enable `VNC`:
+```
+sudo raspi-config
+"3. Boot Options" – "B1 Desktop/CLI" – "B4 Desktop Autologin"
+"5. Interfacing Options" – "P3 VNC" – "Yes"
+"7. Advanced Options" – "A5 Resolution" – "DMT Mode 85 1280X720 60Hz 16:9"
 ```
