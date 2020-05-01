@@ -78,7 +78,7 @@ make -j1
 sudo make install
 ````
 
-* Install `pyrealsense2`:
+* Install RealSense SDK `pyrealsense2` Python bindings for `librealsense`:
 ````
 cd ~/librealsense/build
 cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
