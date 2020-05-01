@@ -11,7 +11,7 @@ sudo raspi-config
 ````
 * Increase swap to 2GB by changing the file below to `CONF_SWAPSIZE=2048`:
 ````
-sudo vim /etc/dphys-swapfile
+sudo vi /etc/dphys-swapfile
 ````
 * Apply the change: 
 ````
