@@ -40,7 +40,7 @@ source ~/.bashrc
 ````
 ## Installation
 
-* Install `protobuf`:
+* Install `protobuf` — Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data:
 ````
 cd ~
 git clone --depth=1 -b v3.10.0 https://github.com/google/protobuf.git
@@ -60,7 +60,7 @@ sudo ldconfig
 protoc --version
 ````
 
-* Install `protobuf`:
+* Install `libtbb-dev` parallelism library for C++:
 ````
 cd ~
 wget https://github.com/PINTO0309/TBBonARMv7/raw/master/libtbb-dev_2018U2_armhf.deb
