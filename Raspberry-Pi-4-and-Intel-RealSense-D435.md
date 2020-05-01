@@ -84,7 +84,7 @@ cd ~/librealsense/build
 cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
 make -j1
 sudo make install
-```
+````
 
 * Modify the path by adding the following line to the `.bashrc` file:
 ````
