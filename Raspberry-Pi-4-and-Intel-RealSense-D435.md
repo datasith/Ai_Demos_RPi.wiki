@@ -134,7 +134,7 @@ GL_RENDERER = V3D 4.2
 GL_VERSION = 2.1 Mesa 19.3.2
 GL_VENDOR = Broadcom
 ```
-The process to make the necessary changes is described in [raspberrypi/Raspberry-Pi-OS-64bit#21](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/21) and [raspberrypi/Raspberry-Pi-OS-64bit#3](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/3). It comes down to how we run `vncserver`, running it from a Putty terminal uses a **VMware** driver, whereas running it via `sudo raspi-config` -> `interfacing options` -> `vncserver` -> `enable` and directly login from the VNC client app then uses the necessary **Broadcom** driver.
+The process to make the necessary changes is described in [raspberrypi/Raspberry-Pi-OS-64bit#21](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/21) and [raspberrypi/Raspberry-Pi-OS-64bit#3](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/3). It comes down to how we run `vncserver`, running it from a Putty terminal uses a **VMware** driver, whereas running it via `sudo raspi-config` > `interfacing options` > `vncserver` > `enable` and directly login from the VNC client app then uses the necessary **Broadcom** driver.
 
 * ERROR: [GLFW Driver Error: GLX: GLX version 1.3 is required](https://github.com/acrobotic/Ai_Demos_RPi/issues/1#issue-628919760)
 ```
