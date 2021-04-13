@@ -121,9 +121,7 @@ realsense-viewer
 pi@raspberrypi:~ $ realsense-viewer
 Could not initialize offscreen context!
 ```
-There is a difference between running vncserver from the terminal and using raspi-config to install it.
-
-If you see the below output you're doing it wrong:
+There is a difference between running vncserver from the terminal and using raspi-config to install it. So, if you see the below output you're doing it wrong:
 ```
 pi@raspberrypi:~ $ glxgears -info
 GL_RENDERER = llvmpipe (LLVM 9.0.1, 128 bits)
