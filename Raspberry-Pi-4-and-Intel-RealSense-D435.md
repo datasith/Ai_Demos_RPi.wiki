@@ -116,8 +116,10 @@ realsense-viewer
 ```
 ![Image of Intel's RealSense Viewer](https://github.com/acrobotic/Ai_Demos_RPi/blob/master/realsense/img/viewer.png)
 ## Debugging
+* [Could not initialize offscreen context!](https://github.com/acrobotic/Ai_Demos_RPi/issues/1#issue-628919760)
 ```
-[Could not initialize offscreen context!](https://github.com/acrobotic/Ai_Demos_RPi/issues/1#issuecomment-638553503)
+pi@raspberrypi:~ $ realsense-viewer
+Could not initialize offscreen context!
 ```
 There is a difference between running vncserver from the terminal and using raspi-config to install it.
 
@@ -128,13 +130,13 @@ GL_RENDERER = llvmpipe (LLVM 9.0.1, 128 bits)
 GL_VERSION = 3.1 Mesa 19.3.2
 GL_VENDOR = VMware, Inc.
 ```
-* Output known to be working:
+Output known to be working:
 ```
 GL_RENDERER = V3D 4.2
 GL_VERSION = 2.1 Mesa 19.3.2
 GL_VENDOR = Broadcom
 ```
-* The process to make the necessary changes is described in [raspberrypi/Raspberry-Pi-OS-64bit#21](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/21) and [raspberrypi/Raspberry-Pi-OS-64bit#3](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/3).
+The process to make the necessary changes is described in [raspberrypi/Raspberry-Pi-OS-64bit#21](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/21) and [raspberrypi/Raspberry-Pi-OS-64bit#3](https://github.com/raspberrypi/Raspberry-Pi-OS-64bit/issues/3).
 
 * For solving the "GLX version 1.3" error:
 ```
@@ -142,4 +144,4 @@ pi@raspberrypi:~ $ realsense-viewer
 GLFW Driver Error: GLX: GLX version 1.3 is required
 Could not initialize offscreen context!
 ```
-* Follow the steps described in [IntelRealSense/librealsense#7343](https://github.com/IntelRealSense/librealsense/issues/7343#issue-701858461).
+Follow the steps described in [IntelRealSense/librealsense#7343](https://github.com/IntelRealSense/librealsense/issues/7343#issue-701858461).
