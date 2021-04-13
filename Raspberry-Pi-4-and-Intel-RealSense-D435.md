@@ -142,4 +142,4 @@ pi@raspberrypi:~ $ realsense-viewer
 GLFW Driver Error: GLX: GLX version 1.3 is required
 Could not initialize offscreen context!
 ```
-Follow the steps described in IntelRealSense/librealsense#7343.
+Follow the steps described in [IntelRealSense/librealsense#7343](IntelRealSense/librealsense#7343).
